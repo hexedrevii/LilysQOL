@@ -1,4 +1,4 @@
-# LynsQOL
+# LilysQOL
 
 A small QOL mod I made for terraria.
 

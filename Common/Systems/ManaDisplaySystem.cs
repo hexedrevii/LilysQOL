@@ -1,12 +1,12 @@
 using System.Collections.Generic;
-using LynsQOL.Common.Config;
-using LynsQOL.Common.UI.ManaDisplay;
+using LilysQOL.Common.Config;
+using LilysQOL.Common.UI.ManaDisplay;
 using Microsoft.Xna.Framework;
 using Terraria;
 using Terraria.ModLoader;
 using Terraria.UI;
 
-namespace LynsQOL.Common.Systems;
+namespace LilysQOL.Common.Systems;
 
 public class ManaDisplaySystem : ModSystem
 {
@@ -24,7 +24,7 @@ public class ManaDisplaySystem : ModSystem
 
     public override void ModifyInterfaceLayers(List<GameInterfaceLayer> layers)
     {
-        if (LynQOLConfig.Instance.ManaIndicatorToggle)
+        if (LilysQOLConfig.Instance.ManaIndicatorToggle)
         {
             int uiTextIdx = layers.FindIndex(l => l.Name == "Vanilla: Resource Bars");
             if (uiTextIdx != -1)
@@ -35,7 +35,7 @@ public class ManaDisplaySystem : ModSystem
                     {
                         _userInterface.Draw(Main.spriteBatch, new GameTime());
                         return true;
-                    }, 
+                    },
                     InterfaceScaleType.UI
                 ));
             }

@@ -2,11 +2,11 @@ using System.ComponentModel;
 using Terraria.ModLoader;
 using Terraria.ModLoader.Config;
 
-namespace LynsQOL.Common.Config;
+namespace LilysQOL.Common.Config;
 
-public class LynQOLConfig : ModConfig
+public class LilysQOLConfig : ModConfig
 {
-    public static LynQOLConfig Instance => ModContent.GetInstance<LynQOLConfig>();
+    public static LilysQOLConfig Instance => ModContent.GetInstance<LilysQOLConfig>();
 
     public override ConfigScope Mode => ConfigScope.ClientSide;
 

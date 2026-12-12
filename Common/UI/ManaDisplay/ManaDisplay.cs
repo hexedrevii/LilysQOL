@@ -1,10 +1,10 @@
-using LynsQOL.Common.Config;
+using LilysQOL.Common.Config;
 using Microsoft.Xna.Framework;
 using Terraria;
 using Terraria.GameContent.UI.Elements;
 using Terraria.UI;
 
-namespace LynsQOL.Common.UI.ManaDisplay;
+namespace LilysQOL.Common.UI.ManaDisplay;
 
 public class ManaDisplay : UIState
 {
@@ -23,7 +23,7 @@ public class ManaDisplay : UIState
 
     public override void Update(GameTime gameTime)
     {
-        if (LynQOLConfig.Instance.ManaIndicatorToggle)
+        if (LilysQOLConfig.Instance.ManaIndicatorToggle)
         {
             Player tPlayer = Main.LocalPlayer;
             if (tPlayer.statMana < tPlayer.statManaMax2)

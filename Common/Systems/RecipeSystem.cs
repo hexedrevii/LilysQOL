@@ -2,7 +2,7 @@ using Terraria;
 using Terraria.ID;
 using Terraria.ModLoader;
 
-namespace LynsQOL.Common.Systems;
+namespace LilysQOL.Common.Systems;
 
 public class RecipeSystem : ModSystem
 {
@@ -15,7 +15,7 @@ public class RecipeSystem : ModSystem
             .AddIngredient(ItemID.RottenChunk, 1)
             .AddTile(TileID.DemonAltar)
             .Register();
-        
+
         // I forgot about you...
         // Why was this biome even created?
         Recipe.Create(ItemID.ViciousMushroom)
@@ -23,13 +23,13 @@ public class RecipeSystem : ModSystem
             .AddIngredient(ItemID.Vertebrae, 1)
             .AddTile(TileID.DemonAltar)
             .Register();
-        
+
         // Bad biome lmao
         Recipe.Create(ItemID.Leather)
             .AddIngredient(ItemID.Vertebrae, 5)
             .AddTile(TileID.Loom)
             .Register();
-        
+
         Recipe.Create(ItemID.TatteredCloth, 2)
             .AddIngredient(ItemID.Leather, 1)
             .AddTile(TileID.Loom)

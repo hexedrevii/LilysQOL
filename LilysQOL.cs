@@ -1,8 +1,8 @@
 using Terraria.ModLoader;
 
-namespace LynsQOL;
+namespace LilysQOL;
 
 /// <summary>
 /// Do not use unless strictly required. Use ModSystem classes.
 /// </summary>
-public class LynsQOL : Mod {}
+public class LilysQOL : Mod {}

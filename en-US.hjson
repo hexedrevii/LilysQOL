@@ -1,0 +1,15 @@
+Mods: {
+	LilysQOL: {
+		Configs: {
+			LilysQOLConfig: {
+				ManaIndicatorToggle: {
+					Label: Mana Indicator Toggle
+					Tooltip: ""
+				}
+
+				Headers.UIElements: U I Elements Header
+				DisplayName: Lilys Q O L Config
+			}
+		}
+	}
+}
