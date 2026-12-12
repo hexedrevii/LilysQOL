@@ -2,13 +2,13 @@ Mods: {
 	LilysQOL: {
 		Configs: {
 			LilysQOLConfig: {
+				// DisplayName: Lilys Q O L Config
+				// Headers.UIElements: U I Elements Header
+
 				ManaIndicatorToggle: {
 					// Label: Mana Indicator Toggle
 					// Tooltip: ""
 				}
-
-				// Headers.UIElements: U I Elements Header
-				// DisplayName: Lilys Q O L Config
 			}
 		}
 	}
