@@ -34,5 +34,10 @@ public class RecipeSystem : ModSystem
             .AddIngredient(ItemID.Leather, 1)
             .AddTile(TileID.Loom)
             .Register();
+
+        Recipe.Create(ItemID.AncientCloth, 2)
+            .AddIngredient(ItemID.Leather, 1)
+            .AddTile(TileID.MythrilAnvil)
+            .Register();
     }
 }

@@ -8,6 +8,7 @@ This mods adds a few recipes to make progression easier.
 - Vile/Vicious mushroom recipes
 - Leather using vertebraes recipe
 - Tattered cloth recipe
+- Ancient cloth recipe
 
 [h1] Shimmer [/h1]
 
