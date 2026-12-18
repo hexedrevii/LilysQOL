@@ -15,5 +15,10 @@ This mods adds a few recipes to make progression easier.
 - Nature's Gift -> Jungle Rose
 - Jungle Rose -> Nature's Gift
 
+- Depth Meter -> Compass
+- Compass -> Depth Meter
+
 [h1] UI [/h1]
 Simple Mana UI that can be turned on and off in the mod's settings.
+
+The mod is open source and available on [url=https://github.com/hexedrevii/LilysQOL]Github[/url]

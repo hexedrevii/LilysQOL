@@ -9,5 +9,8 @@ public class ShimmerSystem : ModSystem
     {
         ItemID.Sets.ShimmerTransformToItem[ItemID.NaturesGift] = ItemID.JungleRose;
         ItemID.Sets.ShimmerTransformToItem[ItemID.JungleRose] = ItemID.NaturesGift;
+
+        ItemID.Sets.ShimmerTransformToItem[ItemID.DepthMeter] = ItemID.Compass;
+        ItemID.Sets.ShimmerTransformToItem[ItemID.Compass] = ItemID.DepthMeter;
     }
 }
