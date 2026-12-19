@@ -2,10 +2,4 @@
 
 A small QOL mod I made for terraria.
 
-Adds a few recipes
-- Vile/Vicious mushroom recipe
-- Leather recipe using vertebrae.
-- Tattered cloth recipe.
-
-And UI
-So far it only adds mana indicator above player for easier mana control.
+Available on the [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3855105750).

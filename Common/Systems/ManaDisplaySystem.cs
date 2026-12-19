@@ -15,6 +15,8 @@ public class ManaDisplaySystem : ModSystem
 
     public override void Load()
     {
+        if (Main.dedServ) return;
+
         MDisplay = new ManaDisplay();
         MDisplay.Activate();
 
@@ -24,6 +26,8 @@ public class ManaDisplaySystem : ModSystem
 
     public override void ModifyInterfaceLayers(List<GameInterfaceLayer> layers)
     {
+        if (Main.dedServ || _userInterface == null) return;
+
         if (LilysQOLConfig.Instance.ManaIndicatorToggle)
         {
             int uiTextIdx = layers.FindIndex(l => l.Name == "Vanilla: Resource Bars");
@@ -44,6 +48,8 @@ public class ManaDisplaySystem : ModSystem
 
     public override void UpdateUI(GameTime gameTime)
     {
+        if (Main.dedServ) return;
+
         _userInterface?.Update(gameTime);
     }
 }

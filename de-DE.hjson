@@ -2,12 +2,12 @@ Mods: {
 	LilysQOL: {
 		Configs: {
 			LilysQOLConfig: {
-				// DisplayName: Lilys Q O L Config
-				// Headers.UIElements: U I Elements Header
+				DisplayName: Mod-Konfiguration
+				Headers.UIElements: UI Elemente
 
 				ManaIndicatorToggle: {
-					// Label: Mana Indicator Toggle
-					// Tooltip: ""
+					Label: Aktiviere Mana-Anzeige
+					Tooltip: Zeigt wie viel Mana man hat über den Spieler an
 				}
 			}
 		}
